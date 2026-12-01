@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ВЭД АВТО — автомобили под заказ и продажа в России</title>
+  <meta name="description" content="ВЭД АВТО: автомобили под заказ из Китая, ОАЭ, Кореи и Грузии, продажа автомобилей в наличии, комиссионная продажа, автоплощадка и таможенное оформление.">
+  <meta name="theme-color" content="#0c0c0e">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== SVG-спрайт: силуэты авто (временные, до реальных фото) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="suv" viewBox="0 0 600 220">
+      <path fill="currentColor" d="M28 158C26 132 34 118 60 112L150 100L208 50C218 42 230 38 248 38H428C450 38 462 44 474 56L520 100L560 108C580 112 588 124 588 140V158C588 166 582 170 574 170H539A64 64 0 0 0 411 170H214A64 64 0 0 0 86 170H40C32 170 28 166 28 158Z"/>
+      <path fill="#000" opacity=".22" d="M28 140H588V158C588 166 582 170 574 170H539A64 64 0 0 0 411 170H214A64 64 0 0 0 86 170H40C32 170 28 166 28 158Z"/>
+      <path fill="#fff" opacity=".28" d="M248 42H428C446 42 456 47 466 57L469 60H213L216 56C224 48 234 42 248 42Z"/>
+      <path fill="#0d0d10" d="M222 58L176 100H318V58Z"/>
+      <path fill="#0d0d10" d="M330 58V100H500L462 64C456 60 450 58 440 58Z"/>
+      <path fill="#fff" opacity=".14" d="M232 58H252L208 100H188Z"/>
+      <path fill="#fff" opacity=".1" d="M352 58H366L366 100H338Z"/>
+      <path fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2" d="M323 102V162M198 104L194 160"/>
+      <rect x="262" y="112" width="26" height="5" rx="2" fill="#000" opacity=".3"/>
+      <rect x="388" y="112" width="26" height="5" rx="2" fill="#000" opacity=".3"/>
+      <path fill="#fff" d="M556 112L584 119V129L552 124Z" opacity=".92"/>
+      <rect x="30" y="118" width="14" height="16" fill="#d0163f"/>
+      <circle cx="150" cy="170" r="48" fill="#0b0b0d"/>
+      <circle cx="150" cy="170" r="31" fill="#2b2b30"/>
+      <circle cx="150" cy="170" r="27" fill="none" stroke="#7b7b84" stroke-width="4" stroke-dasharray="7 6"/>
+      <circle cx="150" cy="170" r="8" fill="#9a9aa2"/>
+      <circle cx="475" cy="170" r="48" fill="#0b0b0d"/>
+      <circle cx="475" cy="170" r="31" fill="#2b2b30"/>
+      <circle cx="475" cy="170" r="27" fill="none" stroke="#7b7b84" stroke-width="4" stroke-dasharray="7 6"/>
+      <circle cx="475" cy="170" r="8" fill="#9a9aa2"/>
+    </symbol>
+    <symbol id="sedan" viewBox="0 0 600 220">
+      <path fill="currentColor" d="M24 160C22 140 30 130 52 126L140 116L210 72C222 64 236 60 256 60H392C414 60 428 66 444 78L488 112L556 120C578 124 590 134 590 148V160C590 166 584 170 576 170H539A64 64 0 0 0 411 170H214A64 64 0 0 0 86 170H36C28 170 24 166 24 160Z"/>
+      <path fill="#000" opacity=".22" d="M24 146H590V160C590 166 584 170 576 170H539A64 64 0 0 0 411 170H214A64 64 0 0 0 86 170H36C28 170 24 166 24 160Z"/>
+      <path fill="#fff" opacity=".26" d="M256 64H392C410 64 422 69 434 78H212C224 70 236 64 256 64Z"/>
+      <path fill="#0d0d10" d="M226 76L176 114H316V76Z"/>
+      <path fill="#0d0d10" d="M328 76V114H470L434 84C426 78 418 76 408 76Z"/>
+      <path fill="#fff" opacity=".14" d="M236 76H256L206 114H186Z"/>
+      <path fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2" d="M321 116V164M194 118L190 162"/>
+      <rect x="258" y="126" width="24" height="5" rx="2" fill="#000" opacity=".3"/>
+      <rect x="382" y="126" width="24" height="5" rx="2" fill="#000" opacity=".3"/>
+      <path fill="#fff" d="M556 124L587 131V139L552 135Z" opacity=".92"/>
+      <rect x="26" y="128" width="14" height="12" fill="#d0163f"/>
+      <circle cx="150" cy="170" r="46" fill="#0b0b0d"/>
+      <circle cx="150" cy="170" r="30" fill="#2b2b30"/>
+      <circle cx="150" cy="170" r="26" fill="none" stroke="#7b7b84" stroke-width="4" stroke-dasharray="7 6"/>
+      <circle cx="150" cy="170" r="8" fill="#9a9aa2"/>
+      <circle cx="475" cy="170" r="46" fill="#0b0b0d"/>
+      <circle cx="475" cy="170" r="30" fill="#2b2b30"/>
+      <circle cx="475" cy="170" r="26" fill="none" stroke="#7b7b84" stroke-width="4" stroke-dasharray="7 6"/>
+      <circle cx="475" cy="170" r="8" fill="#9a9aa2"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 3.6 2.9 10.8c-1.3.5-1.2 1.3-.2 1.6l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6zM9.7 14.2l-.4 4-1.4-4.6 10.4-6.6-8.6 7.2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 5h16v11H9l-5 4z"/></symbol>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+</svg>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- ===== ШАПКА ===== -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="logo" href="#top" aria-label="ВЭД АВТО — на главную">
+      <img src="assets/images/logo-h.png" alt="ВЭД АВТО" width="798" height="200">
+    </a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="#order">Под заказ</a>
+      <a href="#stock">В наличии</a>
+      <a href="#sell">Комиссия</a>
+      <a href="#yard">Площадка</a>
+      <a href="#customs">Растаможка</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="hdr__phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+    <a class="btn btn--sm hdr__cta" href="#contact"><span>Оставить заявку</span></a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== МОБИЛЬНОЕ МЕНЮ ===== -->
+<div class="mnav" id="mnav" aria-hidden="true" role="dialog" aria-label="Меню">
+  <div class="mnav__road" aria-hidden="true"></div>
+  <div class="mnav__word" aria-hidden="true">ВЭД АВТО</div>
+  <div class="mnav__in">
+    <img class="mnav__logo" src="assets/images/logo-h-light.png" alt="ВЭД АВТО" width="798" height="200">
+    <div class="mnav__lanes">
+      <a href="#order" class="mlane">
+        <svg class="mlane__car"><use href="#suv"/></svg>
+        <small>Из-за рубежа</small><b>Авто под заказ</b>
+      </a>
+      <a href="#stock" class="mlane mlane--alt">
+        <svg class="mlane__car"><use href="#sedan"/></svg>
+        <small>Площадка в России</small><b>Авто в наличии</b>
+      </a>
+    </div>
+    <nav class="mnav__links" aria-label="Мобильное меню">
+      <a href="#order"><span>Под заказ</span><svg><use href="#i-arrow"/></svg></a>
+      <a href="#stock"><span>В наличии</span><svg><use href="#i-arrow"/></svg></a>
+      <a href="#sell"><span>Комиссионная продажа</span><svg><use href="#i-arrow"/></svg></a>
+      <a href="#yard"><span>Наша площадка</span><svg><use href="#i-arrow"/></svg></a>
+      <a href="#customs"><span>Таможенное оформление</span><svg><use href="#i-arrow"/></svg></a>
+      <a href="#contact"><span>Контакты</span><svg><use href="#i-arrow"/></svg></a>
+    </nav>
+    <div class="mnav__foot">
+      <a class="mnav__phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+      <p>Ежедневно с 9:00 до 20:00</p>
+      <div class="mnav__msg">
+        <a href="#" aria-label="Telegram"><svg><use href="#i-tg"/></svg>Telegram</a>
+        <a href="#" aria-label="MAX"><svg><use href="#i-chat"/></svg>MAX</a>
+        <a href="#" aria-label="WhatsApp"><svg><use href="#i-chat"/></svg>WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ===== 1. ГЛАВНЫЙ ЭКРАН ===== -->
+<section class="hero">
+  <div class="hero__head wrap">
+    <h1 class="hero__title">
+      <span class="ln"><span>ВЭД АВТО —</span></span>
+      <span class="ln"><span>автомобили под заказ</span></span>
+      <span class="ln"><span>и продажа в России</span></span>
+    </h1>
+    <p class="hero__sub">Привозим автомобили из-за рубежа, продаём автомобили на внутреннем рынке и помогаем собственникам выгодно реализовать свои автомобили.</p>
+  </div>
+
+  <div class="lanes">
+    <!-- Блок 1 -->
+    <article class="lane lane--import">
+      <svg class="lane__scene" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0c0c0e"/><stop offset=".55" stop-color="#3b0a18"/><stop offset=".8" stop-color="#8e1b36"/>
+          </linearGradient>
+          <linearGradient id="groundA" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1a0b10"/><stop offset="1" stop-color="#0c0c0e"/>
+          </linearGradient>
+          <pattern id="rib" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="none"/><rect width="3" height="10" fill="#000" opacity=".22"/></pattern>
+        </defs>
+        <rect width="800" height="600" fill="url(#skyA)"/>
+        <g transform="translate(0 -100)">
+        <g class="dp" data-depth="6">
+          <circle cx="590" cy="330" r="110" fill="#c22a4b" opacity=".35"/>
+          <circle cx="590" cy="330" r="62" fill="#e8576f" opacity=".45"/>
+        </g>
+        <g class="dp" data-depth="12" fill="#14070b">
+          <path d="M80 450V190h14v260zM94 200h190v12H94zM250 212l-60 90h-14l60-90zM130 212v130h-8V212z"/>
+          <path d="M600 450V150h12v300zM612 160h150v10H612zM700 170v120h-6V170z"/>
+          <path d="M300 452h420l-30 40H330z"/>
+        </g>
+        <g class="dp" data-depth="18">
+          <rect x="360" y="404" width="62" height="34" fill="#5a1a28"/><rect x="424" y="404" width="62" height="34" fill="#2c2c31"/>
+          <rect x="488" y="404" width="62" height="34" fill="#7d0f26"/><rect x="552" y="404" width="62" height="34" fill="#3d3d44"/>
+          <rect x="392" y="370" width="62" height="34" fill="#3d3d44"/><rect x="456" y="370" width="62" height="34" fill="#7d0f26"/>
+          <rect x="520" y="370" width="62" height="34" fill="#2c2c31"/>
+          <rect x="360" y="370" width="254" height="68" fill="url(#rib)"/>
+        </g>
+        <rect y="452" width="800" height="260" fill="url(#groundA)"/>
+        <g class="dp" data-depth="26">
+          <rect x="0" y="330" width="120" height="44" fill="#2a2a30"/><rect x="0" y="374" width="120" height="44" fill="#6b1023"/>
+          <rect x="0" y="418" width="120" height="44" fill="#1f1f24"/><rect x="0" y="330" width="120" height="132" fill="url(#rib)"/>
+        </g>
+        <g class="dp" data-depth="40">
+          <ellipse cx="420" cy="528" rx="250" ry="16" fill="#000" opacity=".6"/>
+          <use href="#suv" x="160" y="330" width="520" height="190" color="#e7e7ea"/>
+          <path d="M120 560h560" stroke="#fff" stroke-opacity=".12" stroke-width="2" stroke-dasharray="26 22"/>
+        </g>
+        </g>
+      </svg>
+      <div class="lane__body">
+        <p class="lane__tag">Из-за рубежа</p>
+        <h2 class="lane__title">Автомобили под&nbsp;заказ</h2>
+        <p class="lane__text">Подбор, покупка, доставка и таможенное оформление автомобилей из Китая, ОАЭ, Кореи и Грузии.</p>
+        <a class="btn" href="#order"><span>Заказать автомобиль</span><svg><use href="#i-arrow"/></svg></a>
+        <ul class="lane__chips"><li>Китай</li><li>ОАЭ</li><li>Корея</li><li>Грузия</li></ul>
+      </div>
+    </article>
+
+    <div class="lanes__road" aria-hidden="true"><span>или</span></div>
+
+    <!-- Блок 2 -->
+    <article class="lane lane--local">
+      <svg class="lane__scene" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="skyB" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0c0c0e"/><stop offset=".7" stop-color="#1d1d22"/><stop offset="1" stop-color="#2a2a30"/>
+          </linearGradient>
+          <linearGradient id="groundB" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#232328"/><stop offset="1" stop-color="#0e0e10"/>
+          </linearGradient>
+        </defs>
+        <rect width="800" height="600" fill="url(#skyB)"/>
+        <g transform="translate(0 -100)">
+        <g class="dp" data-depth="8">
+          <path d="M150 120 30 470h260z" fill="url(#beam)" opacity=".35"/>
+          <path d="M650 120 510 470h270z" fill="url(#beam)" opacity=".35"/>
+          <rect x="146" y="110" width="8" height="360" fill="#2f2f35"/><rect x="128" y="104" width="44" height="12" fill="#f3f3f5"/>
+          <rect x="646" y="110" width="8" height="360" fill="#2f2f35"/><rect x="628" y="104" width="44" height="12" fill="#f3f3f5"/>
+        </g>
+        <g class="dp" data-depth="12" stroke="#3a3a41" stroke-width="2">
+          <path d="M0 380h800M0 400h800"/>
+          <path d="M40 380v40M120 380v40M200 380v40M280 380v40M360 380v40M440 380v40M520 380v40M600 380v40M680 380v40M760 380v40"/>
+        </g>
+        <rect y="420" width="800" height="290" fill="url(#groundB)"/>
+        <g class="dp" data-depth="18">
+          <use href="#sedan" x="-20" y="372" width="170" height="62" color="#34343a"/>
+          <use href="#suv" x="130" y="366" width="170" height="62" color="#5a1a28"/>
+          <use href="#sedan" x="290" y="372" width="170" height="62" color="#3e3e45"/>
+          <use href="#suv" x="450" y="366" width="170" height="62" color="#2b2b31"/>
+          <use href="#sedan" x="610" y="372" width="170" height="62" color="#47474f"/>
+        </g>
+        <g class="dp" data-depth="26" stroke="#fff" stroke-opacity=".18" stroke-width="3">
+          <path d="M60 600 180 450M260 600 320 450M480 600 470 450M690 600 620 450"/>
+        </g>
+        <g class="dp" data-depth="40">
+          <ellipse cx="400" cy="540" rx="250" ry="16" fill="#000" opacity=".65"/>
+          <use href="#sedan" x="130" y="345" width="540" height="198" color="#8f1631"/>
+          <g transform="translate(640 300)">
+            <rect x="-2" y="40" width="5" height="100" fill="#55555c"/>
+            <rect x="-56" y="0" width="112" height="44" fill="#fff"/>
+            <text x="0" y="28" text-anchor="middle" font-family="Unbounded, sans-serif" font-size="13" font-weight="700" fill="#7d0f26">В НАЛИЧИИ</text>
+          </g>
+        </g>
+        </g>
+      </svg>
+      <div class="lane__body">
+        <p class="lane__tag">Площадка в России</p>
+        <h2 class="lane__title">Автомобили в&nbsp;России</h2>
+        <p class="lane__text">Продажа автомобилей в наличии, комиссионная реализация и помощь в продаже вашего автомобиля.</p>
+        <a class="btn" href="#stock"><span>Посмотреть автомобили</span><svg><use href="#i-arrow"/></svg></a>
+        <ul class="lane__chips"><li>В наличии</li><li>Комиссия</li><li>Хранение</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- бегущая строка -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Китай</span><i></i><span>ОАЭ</span><i></i><span>Южная Корея</span><i></i><span>Грузия</span><i></i><span>Россия</span><i></i><span>Площадка</span><i></i><span>Комиссия</span><i></i><span>Растаможка</span><i></i>
+    <span>Китай</span><i></i><span>ОАЭ</span><i></i><span>Южная Корея</span><i></i><span>Грузия</span><i></i><span>Россия</span><i></i><span>Площадка</span><i></i><span>Комиссия</span><i></i><span>Растаможка</span><i></i>
+  </div>
+</div>
+
+<!-- ===== 3. АВТО ПОД ЗАКАЗ ===== -->
+<section class="sec order" id="order">
+  <div class="wrap order__grid">
+    <div class="order__aside">
+      <div class="order__sticky">
+        <p class="kicker" data-reveal>Направление 1</p>
+        <h2 class="h2" data-reveal>Автомобили под заказ из&#8209;за рубежа</h2>
+        <p class="lead" data-reveal>Находим машину под ваш бюджет, проверяем её и привозим в Россию с полным пакетом документов. Вы получаете автомобиль, готовый к постановке на учёт.</p>
+        <ul class="countries" data-reveal>
+          <li><b>Китай</b><span>Новые авто, гибриды и электромобили</span></li>
+          <li><b>ОАЭ</b><span>Премиум и редкие комплектации</span></li>
+          <li><b>Южная Корея</b><span>Авто с прозрачной историей</span></li>
+          <li><b>Грузия</b><span>Авто с американских и европейских аукционов</span></li>
+        </ul>
+        <a class="btn" href="#contact" data-type="Подбор под заказ" data-reveal><span>Оставить заявку на подбор</span><svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="order__main">
+      <figure class="order__visual" data-reveal="clip">
+        <svg viewBox="0 0 900 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16161a"/><stop offset="1" stop-color="#4a0d1d"/></linearGradient>
+          </defs>
+          <rect width="900" height="520" fill="url(#skyC)"/>
+          <g data-speed="-0.06">
+            <path d="M40 520V120h16v400zM56 130h300v14H56zM300 144l-70 110h-16l70-110z" fill="#0f0f12"/>
+            <path d="M640 520V90h14v430zM654 100h220v12H654z" fill="#0f0f12"/>
+          </g>
+          <g data-speed="-0.12">
+            <path d="M120 420h660l-46 60H170z" fill="#101013"/>
+            <g>
+              <rect x="210" y="354" width="80" height="34" fill="#7d0f26"/><rect x="292" y="354" width="80" height="34" fill="#34343b"/><rect x="374" y="354" width="80" height="34" fill="#5a1a28"/><rect x="456" y="354" width="80" height="34" fill="#25252a"/><rect x="538" y="354" width="80" height="34" fill="#7d0f26"/><rect x="620" y="354" width="80" height="34" fill="#3e3e45"/>
+              <rect x="250" y="320" width="80" height="34" fill="#3e3e45"/><rect x="332" y="320" width="80" height="34" fill="#9a1a38"/><rect x="414" y="320" width="80" height="34" fill="#25252a"/><rect x="496" y="320" width="80" height="34" fill="#5a1a28"/><rect x="578" y="320" width="80" height="34" fill="#34343b"/>
+              <rect x="210" y="388" width="490" height="32" fill="#1c1c20"/>
+              <rect x="210" y="320" width="490" height="100" fill="url(#rib)"/>
+            </g>
+          </g>
+          <rect y="470" width="900" height="50" fill="#0c0c0e"/>
+          <path d="M0 492h900" stroke="#fff" stroke-opacity=".08" stroke-width="6"/>
+        </svg>
+        <figcaption>Временная иллюстрация — заменим реальными фото привезённых машин</figcaption>
+      </figure>
+
+      <ol class="steps">
+        <li class="step" data-reveal><b>Подбор за рубежом</b><p>Ищем варианты под ваш бюджет и пожелания, сравниваем цены по странам.</p></li>
+        <li class="step" data-reveal><b>Покупка автомобиля</b><p>Выкупаем выбранный автомобиль у продавца или на аукционе по договору.</p></li>
+        <li class="step" data-reveal><b>Проверка характеристик и документов</b><p>Сверяем комплектацию, пробег, историю и юридическую чистоту.</p></li>
+        <li class="step" data-reveal><b>Доставка в Россию</b><p>Организуем логистику и держим вас в курсе, где сейчас машина.</p></li>
+        <li class="step" data-reveal><b>Таможенное оформление</b><p>Рассчитываем и оплачиваем платежи, проходим таможню за вас.</p></li>
+        <li class="step" data-reveal><b>ЭПТС и СБКТС</b><p>Оформляем электронный паспорт и свидетельство о безопасности конструкции.</p></li>
+        <li class="step" data-reveal><b>Передача автомобиля клиенту</b><p>Вручаем машину и документы, готовые к постановке на учёт.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. АВТО В НАЛИЧИИ ===== -->
+<section class="sec stock" id="stock">
+  <div class="wrap">
+    <div class="stock__head">
+      <div>
+        <p class="kicker" data-reveal>Направление 2</p>
+        <h2 class="h2" data-reveal>Автомобили в наличии</h2>
+        <p class="lead" data-reveal>Машины на нашей площадке и в пути. Можно приехать, посмотреть и проехаться.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="Фильтр автомобилей" data-reveal>
+        <button class="chip is-on" data-f="all">Все</button>
+        <button class="chip" data-f="cross">Кроссоверы</button>
+        <button class="chip" data-f="sedan">Седаны</button>
+        <button class="chip" data-f="ev">Электро</button>
+        <button class="chip" data-f="way">В пути</button>
+      </div>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div class="stock__foot">
+      <p class="note">Демо-карточки: марки, цены и статусы для примера. Каталог будет редактироваться через админ-панель.</p>
+      <a class="btn btn--dark" href="#stock"><span>Весь каталог</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. КОМИССИЯ ===== -->
+<section class="sec sell" id="sell">
+  <div class="sell__bgword" aria-hidden="true" data-speed="0.12">КОМИССИЯ</div>
+  <div class="wrap sell__grid">
+    <div>
+      <h2 class="h2" data-reveal>Продайте автомобиль через ВЭД&nbsp;АВТО</h2>
+      <p class="lead" data-reveal>Принимаем автомобили на комиссионную продажу, размещаем на площадке, организуем фотосъёмку, рекламу, показы и сопровождаем сделку до передачи автомобиля покупателю.</p>
+      <ul class="sell__list">
+        <li data-reveal><b>Место на охраняемой площадке</b><span>Машина стоит у нас, а не во дворе. Покупатели приезжают к нам.</span></li>
+        <li data-reveal><b>Фото и реклама</b><span>Снимаем, пишем объявление и размещаем на площадках.</span></li>
+        <li data-reveal><b>Показы и переговоры</b><span>Отвечаем на звонки, показываем машину, торгуемся за вас.</span></li>
+        <li data-reveal><b>Безопасная сделка</b><span>Сопровождаем оформление до передачи автомобиля покупателю.</span></li>
+      </ul>
+    </div>
+    <div class="calc" data-reveal>
+      <label class="calc__label" for="price">Сколько стоит ваш автомобиль?</label>
+      <output class="calc__price" id="priceOut">2 500 000 ₽</output>
+      <input class="range" type="range" id="price" min="300000" max="15000000" step="50000" value="2500000">
+      <div class="calc__scale"><span>300 тыс.</span><span>15 млн</span></div>
+      <dl class="calc__rows">
+        <div><dt>Комиссия ВЭД АВТО</dt><dd id="feeOut">100 000 ₽</dd></div>
+        <div class="calc__net"><dt>Вы получаете</dt><dd id="netOut">2 400 000 ₽</dd></div>
+      </dl>
+      <p class="calc__terms">Комиссия: 4% от стоимости автомобиля, минимум 30&nbsp;000&nbsp;₽.</p>
+      <button class="btn btn--light btn--wide" data-modal="Автомобиль на комиссию"><span>Оставить автомобиль на продажу</span><svg><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. ПЛОЩАДКА (горизонтальный скролл) ===== -->
+<section class="yard" id="yard">
+  <div class="yard__pin">
+    <div class="yard__track" id="yardTrack">
+      <div class="ypanel ypanel--intro">
+        <h2 class="h2">Наша автомобильная площадка</h2>
+        <p class="lead">Это не только онлайн. У нас есть реальная площадка, где стоят машины в наличии и автомобили клиентов на комиссии. Приезжайте и смотрите вживую.</p>
+        <p class="yard__hint"><svg><use href="#i-arrow"/></svg>Листайте дальше</p>
+      </div>
+
+      <figure class="ypanel">
+        <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="420" fill="#1b1b1f"/>
+          <g stroke="#fff" stroke-opacity=".25" stroke-width="3">
+            <path d="M40 60h520M40 210h520M40 360h520"/>
+            <path d="M40 60v300M110 60v120M180 60v120M250 60v120M320 60v120M390 60v120M460 60v120M530 60v120M110 240v120M180 240v120M250 240v120M320 240v120M390 240v120M460 240v120M530 240v120"/>
+          </g>
+          <g>
+            <rect x="52" y="74" width="46" height="92" rx="12" fill="#e7e7ea"/><rect x="122" y="74" width="46" height="92" rx="12" fill="#8f1631"/><rect x="262" y="74" width="46" height="92" rx="12" fill="#3e3e45"/><rect x="332" y="74" width="46" height="92" rx="12" fill="#c9c9ce"/><rect x="402" y="74" width="46" height="92" rx="12" fill="#2b2b31"/><rect x="472" y="74" width="46" height="92" rx="12" fill="#5a1a28"/>
+            <rect x="52" y="254" width="46" height="92" rx="12" fill="#5a5a62"/><rect x="192" y="254" width="46" height="92" rx="12" fill="#e7e7ea"/><rect x="262" y="254" width="46" height="92" rx="12" fill="#8f1631"/><rect x="402" y="254" width="46" height="92" rx="12" fill="#c9c9ce"/><rect x="472" y="254" width="46" height="92" rx="12" fill="#34343a"/>
+          </g>
+          <g fill="#000" opacity=".35"><rect x="58" y="100" width="34" height="26" rx="6"/><rect x="128" y="100" width="34" height="26" rx="6"/><rect x="268" y="100" width="34" height="26" rx="6"/><rect x="338" y="100" width="34" height="26" rx="6"/><rect x="408" y="100" width="34" height="26" rx="6"/><rect x="478" y="100" width="34" height="26" rx="6"/><rect x="58" y="280" width="34" height="26" rx="6"/><rect x="198" y="280" width="34" height="26" rx="6"/><rect x="268" y="280" width="34" height="26" rx="6"/><rect x="408" y="280" width="34" height="26" rx="6"/><rect x="478" y="280" width="34" height="26" rx="6"/></g>
+        </svg>
+        <figcaption><b>Общий вид</b><span>Ровное покрытие, разметка, удобный подъезд</span></figcaption>
+      </figure>
+
+      <figure class="ypanel">
+        <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="420" fill="#141417"/>
+          <rect y="300" width="600" height="120" fill="#202025"/>
+          <use href="#suv" x="-30" y="210" width="260" height="96" color="#c9c9ce"/>
+          <use href="#sedan" x="180" y="216" width="260" height="96" color="#8f1631"/>
+          <use href="#suv" x="380" y="210" width="260" height="96" color="#3e3e45"/>
+          <g font-family="Unbounded, sans-serif" font-size="13" font-weight="700">
+            <rect x="40" y="150" width="120" height="34" fill="#fff"/><text x="100" y="172" text-anchor="middle" fill="#0c0c0e">2,1 млн ₽</text>
+            <rect x="250" y="150" width="120" height="34" fill="#7d0f26"/><text x="310" y="172" text-anchor="middle" fill="#fff">3,9 млн ₽</text>
+            <rect x="450" y="150" width="120" height="34" fill="#fff"/><text x="510" y="172" text-anchor="middle" fill="#0c0c0e">4,3 млн ₽</text>
+          </g>
+        </svg>
+        <figcaption><b>Автомобили в наличии</b><span>Все машины из каталога стоят здесь</span></figcaption>
+      </figure>
+
+      <figure class="ypanel">
+        <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="420" fill="#120a0d"/>
+          <path d="M150 120 600 330V420H380z" fill="#7d0f26" opacity=".35"/>
+          <path d="M150 120 600 360V420H460z" fill="#c22a4b" opacity=".25"/>
+          <rect x="60" y="40" width="10" height="120" fill="#3a3a40"/>
+          <g transform="rotate(24 120 120)"><rect x="70" y="96" width="120" height="48" rx="6" fill="#e7e7ea"/><circle cx="186" cy="120" r="16" fill="#0c0c0e"/><circle cx="186" cy="120" r="7" fill="#c22a4b"/></g>
+          <text x="560" y="110" text-anchor="end" font-family="Unbounded, sans-serif" font-size="88" font-weight="800" fill="#fff" opacity=".9">24/7</text>
+        </svg>
+        <figcaption><b>Безопасность и видеонаблюдение</b><span>Камеры и охрана круглосуточно</span></figcaption>
+      </figure>
+
+      <figure class="ypanel">
+        <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="420" fill="#18181c"/>
+          <path d="M300 0 120 330h360z" fill="url(#beam)" opacity=".4"/>
+          <rect x="250" y="0" width="100" height="14" fill="#f3f3f5"/>
+          <rect y="330" width="600" height="90" fill="#232328"/>
+          <use href="#sedan" x="80" y="214" width="440" height="160" color="#e7e7ea"/>
+          <circle cx="190" cy="335" r="58" fill="none" stroke="#c22a4b" stroke-width="6"/>
+          <path d="M232 376l44 40" stroke="#c22a4b" stroke-width="10" stroke-linecap="round"/>
+        </svg>
+        <figcaption><b>Удобный осмотр</b><span>Хорошее освещение, можно спокойно всё проверить</span></figcaption>
+      </figure>
+
+      <figure class="ypanel">
+        <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="420" fill="#4a0816"/>
+          <rect y="320" width="600" height="100" fill="#2a050d"/>
+          <use href="#suv" x="70" y="160" width="460" height="168" color="#2b2b31"/>
+          <g transform="translate(430 70)"><rect width="140" height="70" fill="#fff"/><text x="70" y="30" text-anchor="middle" font-family="Unbounded, sans-serif" font-size="12" font-weight="700" fill="#7d0f26">ВАШ</text><text x="70" y="52" text-anchor="middle" font-family="Unbounded, sans-serif" font-size="12" font-weight="700" fill="#7d0f26">АВТОМОБИЛЬ</text></g>
+          <path d="M500 140v40" stroke="#fff" stroke-width="3"/>
+        </svg>
+        <figcaption><b>Размещение ваших автомобилей</b><span>Ответственное хранение и комиссия</span></figcaption>
+      </figure>
+    </div>
+    <div class="yard__bar" aria-hidden="true"><span id="yardBar"></span></div>
+    <p class="yard__note">Иллюстрации временные — заменим фотографиями реальной площадки</p>
+  </div>
+</section>
+
+<!-- ===== 7. ТАМОЖНЯ ===== -->
+<section class="sec customs" id="customs">
+  <div class="wrap customs__grid">
+    <div>
+      <h2 class="h2" data-reveal>Таможенное оформление</h2>
+      <p class="lead" data-reveal>Берём на себя таможню и документы, даже если автомобиль вы купили сами. Заранее считаем платежи, чтобы не было сюрпризов.</p>
+      <ul class="svc">
+        <li data-reveal><span>Таможенное оформление автомобилей</span></li>
+        <li data-reveal><span>Расчёт таможенных платежей</span></li>
+        <li data-reveal><span>Оформление ЭПТС</span></li>
+        <li data-reveal><span>Оформление СБКТС</span></li>
+        <li data-reveal><span>Сопровождение утилизационного сбора</span></li>
+        <li data-reveal><span>Документальное сопровождение</span></li>
+      </ul>
+    </div>
+    <form class="doc js-form" data-reveal novalidate>
+      <div class="doc__stamp" aria-hidden="true"><span>ВЭД АВТО</span><b>ОФОРМЛЕНО</b></div>
+      <p class="doc__title">Расчёт стоимости оформления</p>
+      <div class="field">
+        <label for="c-country">Страна покупки</label>
+        <select id="c-country" name="country"><option>Китай</option><option>ОАЭ</option><option>Южная Корея</option><option>Грузия</option><option>Другая</option></select>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="c-year">Год выпуска</label><input id="c-year" name="year" inputmode="numeric" placeholder="2023"></div>
+        <div class="field"><label for="c-vol">Объём, см³</label><input id="c-vol" name="vol" inputmode="numeric" placeholder="1998"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="c-hp">Мощность, л.с.</label><input id="c-hp" name="hp" inputmode="numeric" placeholder="150"></div>
+        <div class="field"><label for="c-phone">Телефон</label><input id="c-phone" name="phone" type="tel" class="js-phone" placeholder="+7 (___) ___-__-__" required></div>
+      </div>
+      <button class="btn btn--wide" type="submit"><span>Рассчитать стоимость оформления</span><svg><use href="#i-arrow"/></svg></button>
+      <p class="form__ok" hidden>Спасибо! Менеджер посчитает платежи и перезвонит.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== 8. ГЕОГРАФИЯ ===== -->
+<section class="sec geo" id="geo">
+  <div class="wrap">
+    <div class="geo__head">
+      <h2 class="h2" data-reveal>География поставок</h2>
+      <p class="lead" data-reveal>Работаем с проверенными партнёрами в четырёх странах и доставляем автомобили в Россию.</p>
+    </div>
+    <div class="geo__map" data-reveal>
+      <svg viewBox="0 0 1000 520" aria-label="Схема маршрутов: Китай, Южная Корея, ОАЭ и Грузия — Россия">
+        <defs>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" opacity=".12"/></pattern>
+        </defs>
+        <rect width="1000" height="520" fill="url(#dots)"/>
+        <g class="routes" fill="none" stroke="#c22a4b" stroke-width="2.5" stroke-dasharray="8 10">
+          <path id="r-cn" d="M720 300Q600 170 430 150"/>
+          <path id="r-kr" d="M870 250Q700 70 430 150"/>
+          <path id="r-ae" d="M330 440Q250 290 430 150"/>
+          <path id="r-ge" d="M280 290Q300 200 430 150"/>
+        </g>
+        <g fill="#fff">
+          <circle r="5"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#r-cn"/></animateMotion></circle>
+          <circle r="5"><animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#r-kr"/></animateMotion></circle>
+          <circle r="5"><animateMotion dur="5.5s" repeatCount="indefinite"><mpath href="#r-ae"/></animateMotion></circle>
+          <circle r="5"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#r-ge"/></animateMotion></circle>
+        </g>
+        <g class="pulse"><circle cx="430" cy="150" r="14" fill="#c22a4b"/><circle cx="430" cy="150" r="14" fill="none" stroke="#c22a4b" stroke-width="2"/></g>
+        <g fill="#fff" font-family="Unbounded, sans-serif" font-weight="700">
+          <text x="456" y="140" font-size="28">Россия</text>
+          <circle cx="720" cy="300" r="8"/><text x="738" y="322" font-size="18">Китай</text>
+          <circle cx="870" cy="250" r="8"/><text x="842" y="290" font-size="18">Южная Корея</text>
+          <circle cx="330" cy="440" r="8"/><text x="350" y="462" font-size="18">ОАЭ</text>
+          <circle cx="280" cy="290" r="8"/><text x="150" y="296" font-size="18">Грузия</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. ЭТАПЫ ===== -->
+<section class="sec process" id="steps">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Как мы работаем</h2>
+    <div class="road" id="road">
+      <div class="road__line"><span class="road__fill"></span><svg class="road__car"><use href="#suv"/></svg></div>
+      <ol class="road__steps">
+        <li><i>1</i><b>Заявка</b><p>Звоните или оставляете заявку, уточняем задачу и бюджет.</p></li>
+        <li><i>2</i><b>Подбор и проверка</b><p>Предлагаем варианты из наличия или из-за рубежа.</p></li>
+        <li><i>3</i><b>Договор и расчёт</b><p>Фиксируем стоимость, сроки и условия в договоре.</p></li>
+        <li><i>4</i><b>Покупка и доставка</b><p>Выкупаем и везём машину или готовим авто с площадки.</p></li>
+        <li><i>5</i><b>Документы</b><p>Таможня, ЭПТС, СБКТС — всё оформляем сами.</p></li>
+        <li><i>6</i><b>Передача ключей</b><p>Вы забираете автомобиль и полный пакет документов.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. ПРЕИМУЩЕСТВА ===== -->
+<section class="sec why" id="why">
+  <div class="wrap">
+    <h2 class="h2" data-reveal>Почему ВЭД АВТО</h2>
+    <div class="why__grid">
+      <article class="why__item why__item--big" data-reveal><h3>Своя площадка</h3><p>Машины можно посмотреть вживую, а не только на фото. Это реальная инфраструктура, а не офис «в телефоне».</p></article>
+      <article class="why__item" data-reveal><h3>Полный цикл</h3><p>Подбор, покупка, доставка, растаможка, ЭПТС и СБКТС в одних руках.</p></article>
+      <article class="why__item" data-reveal><h3>Два рынка</h3><p>Привезём под заказ или продадим из наличия — честно сравним, что выгоднее.</p></article>
+      <article class="why__item" data-reveal><h3>Работаем по договору</h3><p>Все услуги оформляем официально от ООО «ВЭД ЭКСПЕРТ».</p></article>
+      <article class="why__item" data-reveal><h3>Прозрачные расчёты</h3><p>Заранее показываем, из чего складывается итоговая цена.</p></article>
+      <article class="why__item why__item--wide" data-reveal><h3>Комиссия без хлопот</h3><p>Фото, реклама, звонки, показы и сделка — на нас. Вы просто получаете деньги за автомобиль.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11. ОТЗЫВЫ ===== -->
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <div class="reviews__head">
+      <h2 class="h2" data-reveal>Отзывы клиентов</h2>
+      <div class="reviews__nav">
+        <button class="arrow" id="revPrev" aria-label="Предыдущий отзыв"><svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+        <button class="arrow" id="revNext" aria-label="Следующий отзыв"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="revs" id="revs">
+      <article class="rev"><p class="rev__q">Здесь будет реальный отзыв клиента, который купил автомобиль под заказ.</p><p class="rev__who"><b>Имя клиента</b><span>Автомобиль · страна</span></p></article>
+      <article class="rev"><p class="rev__q">Здесь будет реальный отзыв клиента, который купил машину с площадки.</p><p class="rev__who"><b>Имя клиента</b><span>Автомобиль · город</span></p></article>
+      <article class="rev"><p class="rev__q">Здесь будет реальный отзыв клиента, который продал автомобиль на комиссии.</p><p class="rev__who"><b>Имя клиента</b><span>Автомобиль · комиссия</span></p></article>
+      <article class="rev"><p class="rev__q">Здесь будет реальный отзыв о таможенном оформлении и документах.</p><p class="rev__who"><b>Имя клиента</b><span>Растаможка · ЭПТС</span></p></article>
+    </div>
+    <p class="note note--light">Места под отзывы: добавим настоящие отзывы клиентов (скриншоты, Авито, Яндекс Карты).</p>
+  </div>
+</section>
+
+<!-- ===== 12. КОНТАКТЫ ===== -->
+<section class="sec contact" id="contact">
+  <div class="wrap contact__grid">
+    <div>
+      <h2 class="h2" data-reveal>Оставьте заявку — перезвоним за 15 минут</h2>
+      <form class="cform js-form" novalidate data-reveal>
+        <fieldset class="tabs">
+          <legend>Что вас интересует?</legend>
+          <label><input type="radio" name="type" value="Под заказ" checked><span>Авто под заказ</span></label>
+          <label><input type="radio" name="type" value="В наличии"><span>Авто в наличии</span></label>
+          <label><input type="radio" name="type" value="Комиссия"><span>Продать авто</span></label>
+          <label><input type="radio" name="type" value="Растаможка"><span>Растаможка</span></label>
+        </fieldset>
+        <div class="field-row">
+          <div class="field"><label for="f-name">Имя</label><input id="f-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required></div>
+          <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" class="js-phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div>
+        </div>
+        <div class="field"><label for="f-msg">Комментарий</label><textarea id="f-msg" name="msg" rows="3" placeholder="Марка, модель, бюджет — что знаете"></textarea></div>
+        <label class="check"><input type="checkbox" required checked><span>Согласен на обработку персональных данных в соответствии с <a href="#">политикой конфиденциальности</a></span></label>
+        <button class="btn btn--light btn--wide" type="submit"><span>Отправить заявку</span><svg><use href="#i-arrow"/></svg></button>
+        <p class="form__ok" hidden>Заявка отправлена. Скоро перезвоним!</p>
+      </form>
+    </div>
+    <aside class="contacts" data-reveal>
+      <a class="contacts__phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+      <dl>
+        <div><dt>Площадка</dt><dd>Адрес уточняется</dd></div>
+        <div><dt>Режим работы</dt><dd>Ежедневно, 9:00–20:00</dd></div>
+        <div><dt>Почта</dt><dd>info@ved-avto.ru</dd></div>
+      </dl>
+      <div class="contacts__msg">
+        <a href="#"><svg><use href="#i-tg"/></svg>Telegram</a>
+        <a href="#"><svg><use href="#i-chat"/></svg>MAX</a>
+        <a href="#"><svg><use href="#i-chat"/></svg>WhatsApp</a>
+      </div>
+      <div class="map" aria-label="Здесь будет карта">
+        <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="220" fill="#1a1a1e"/>
+          <g stroke="#2e2e34" stroke-width="10"><path d="M0 60h400M0 160h400M90 0v220M260 0v220"/></g>
+          <g stroke="#3a3a42" stroke-width="3"><path d="M0 110h400M180 0v220M340 0v220"/></g>
+          <path d="M200 70a26 26 0 0 1 26 26c0 20-26 48-26 48s-26-28-26-48a26 26 0 0 1 26-26z" fill="#c22a4b"/>
+          <circle cx="200" cy="96" r="9" fill="#fff"/>
+        </svg>
+        <span>Интерактивная карта появится, когда будет адрес</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== ПОДВАЛ ===== -->
+<footer class="ftr">
+  <div class="wrap ftr__grid">
+    <div>
+      <a class="ftr__logo" href="#top"><img src="assets/images/logo-light.png" alt="ВЭД АВТО" width="600" height="553" loading="lazy"></a>
+      <p>Автомобили под заказ из-за рубежа и продажа автомобилей в России.</p>
+    </div>
+    <nav class="ftr__nav" aria-label="Разделы">
+      <a href="#order">Под заказ</a><a href="#stock">В наличии</a><a href="#sell">Комиссия</a>
+      <a href="#yard">Площадка</a><a href="#customs">Растаможка</a><a href="#contact">Контакты</a>
+    </nav>
+    <div class="ftr__contacts">
+      <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+      <span>info@ved-avto.ru</span>
+    </div>
+  </div>
+  <div class="ftr__word" aria-hidden="true" data-speed="-0.08">ВЭД АВТО</div>
+  <div class="wrap ftr__bottom">
+    <span>© 2026 ООО «ВЭД ЭКСПЕРТ»</span>
+    <a href="#">Политика конфиденциальности</a>
+    <a href="https://студия-сайтика.рф/?utm_source=client_sites&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="noopener">Сайт разработан в студии Сайтика</a>
+  </div>
+</footer>
+
+<!-- нижняя панель на телефоне -->
+<div class="mbar" id="mbar">
+  <a href="tel:+70000000000"><svg><use href="#i-phone"/></svg>Позвонить</a>
+  <a href="#"><svg><use href="#i-tg"/></svg>Telegram</a>
+  <a href="#contact" class="mbar__cta">Заявка</a>
+</div>
+
+<!-- модальное окно -->
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal__bg" data-close></div>
+  <form class="modal__box js-form" novalidate>
+    <button class="modal__x" type="button" data-close aria-label="Закрыть"></button>
+    <p class="modal__kicker" id="modalKicker">Заявка</p>
+    <p class="modal__title" id="modalTitle">Записаться на просмотр</p>
+    <div class="field"><label for="m-name">Имя</label><input id="m-name" name="name" placeholder="Как к вам обращаться" required></div>
+    <div class="field"><label for="m-phone">Телефон</label><input id="m-phone" name="phone" type="tel" class="js-phone" placeholder="+7 (___) ___-__-__" required></div>
+    <label class="check"><input type="checkbox" required checked><span>Согласен на обработку персональных данных</span></label>
+    <button class="btn btn--wide" type="submit"><span>Отправить</span><svg><use href="#i-arrow"/></svg></button>
+    <p class="form__ok" hidden>Готово! Перезвоним и договоримся о времени.</p>
+  </form>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

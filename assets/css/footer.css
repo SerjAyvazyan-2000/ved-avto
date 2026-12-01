@@ -1,0 +1,28 @@
+/* ========== ПОДВАЛ ========== */
+.ftr { position: relative; background: var(--ink); color: #fff; padding-top: clamp(60px, 8vw, 110px); overflow: hidden; }
+.ftr__grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, .8fr); gap: 40px; align-items: start; }
+.ftr__logo img { width: 190px; height: auto; margin-bottom: 18px; }
+.ftr__grid p { color: var(--gray-l); max-width: 34ch; font-size: 15px; }
+.ftr__nav { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: 12px 40px; }
+.ftr__nav a, .ftr__contacts a { font-weight: 500; transition: color .3s; }
+.ftr__nav a:hover, .ftr__contacts a:hover { color: var(--bord-hi); }
+.ftr__contacts { display: grid; gap: 8px; font-size: 15px; }
+.ftr__contacts a { font: 700 18px var(--f-d); white-space: nowrap; }
+.ftr__contacts span { color: var(--gray-l); }
+.ftr__word {
+  margin-top: clamp(40px, 6vw, 80px);
+  font: 800 clamp(64px, 17.5vw, 300px)/0.82 var(--f-d);
+  letter-spacing: -.05em;
+  white-space: nowrap;
+  text-align: center;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, .16);
+  user-select: none;
+}
+.ftr__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-top: 24px; padding-bottom: 28px; border-top: 1px solid #222228; font-size: 13px; color: var(--gray-l); }
+.ftr__bottom a { transition: color .3s; }
+.ftr__bottom a:hover { color: #fff; }
+
+@media (max-width: 860px) {
+  .ftr__grid { grid-template-columns: 1fr; gap: 30px; }
+}

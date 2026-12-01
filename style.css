@@ -1,0 +1,14 @@
+/*
+  ВЭД АВТО — главный файл стилей.
+  Подключает все модули из assets/css.
+  VOICE: уверенный автомобильный бизнес, без лишнего глянца.
+  IDEA: две полосы дороги — импорт и площадка в России идут рядом и на равных.
+  PICTURE: сцены порта и площадки, силуэты авто (временно, до реальных фото).
+  COLOUR/TYPE: чёрный, бордовый, белый, серый · Unbounded + Onest.
+  LAYOUT: тёмные и светлые полосы во всю ширину, контент до 1320px.
+*/
+@import url("assets/css/base.css");
+@import url("assets/css/header.css");
+@import url("assets/css/hero.css");
+@import url("assets/css/sections.css");
+@import url("assets/css/footer.css");
