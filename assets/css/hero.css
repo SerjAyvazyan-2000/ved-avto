@@ -17,13 +17,13 @@
 .hero__head {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   align-items: end;
   gap: 24px 48px;
   padding-bottom: clamp(32px, 4.5vw, 60px);
 }
 .hero__title {
-  font: 700 clamp(26px, 4.2vw, 60px)/1.04 var(--f-d);
+  font: 700 clamp(24px, 3.5vw, 52px)/1.08 var(--f-d);
   letter-spacing: -.035em;
 }
 .hero__title .ln { display: block; overflow: hidden; padding-bottom: .06em; }

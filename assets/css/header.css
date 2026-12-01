@@ -21,10 +21,10 @@
   gap: clamp(16px, 2vw, 32px);
 }
 .logo { flex: none; display: block; }
-.logo img { height: 50px; width: auto; }
+.logo img { height: 46px; width: auto; }
 
-.nav { display: flex; gap: clamp(14px, 1.6vw, 28px); margin-left: auto; }
-.nav a { position: relative; font-size: 15px; font-weight: 500; padding: 8px 0; color: var(--ink); transition: color .3s; }
+.nav { display: flex; gap: clamp(14px, 1.4vw, 26px); margin-left: auto; }
+.nav a { position: relative; white-space: nowrap; font-size: 14px; font-weight: 500; padding: 8px 0; color: var(--ink); transition: color .3s; }
 .nav a::after {
   content: "";
   position: absolute;
@@ -137,10 +137,10 @@
 
 @keyframes road { to { background-position: 0 60px; } }
 
-@media (max-width: 1180px) {
+@media (max-width: 1440px) {
   .hdr__phone { display: none; }
 }
-@media (max-width: 1020px) {
+@media (max-width: 1280px) {
   .nav, .hdr__cta { display: none; }
   .burger { display: block; }
   .logo img { height: 44px; }

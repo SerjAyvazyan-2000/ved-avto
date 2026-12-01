@@ -78,7 +78,7 @@
   };
   burger.addEventListener('click', () => setMenu(!mnav.classList.contains('is-open')));
   $$('a', mnav).forEach(a => a.addEventListener('click', () => setMenu(false)));
-  addEventListener('resize', () => { if (innerWidth > 1020 && mnav.classList.contains('is-open')) setMenu(false); });
+  addEventListener('resize', () => { if (innerWidth > 1280 && mnav.classList.contains('is-open')) setMenu(false); });
 
   /* ---------- Модалка ---------- */
   const modal = $('#modal');
